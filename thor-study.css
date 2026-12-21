@@ -1,0 +1,96 @@
+.thor-authors {
+  font-size: 1.5rem;
+  text-wrap: balance;
+}
+.subtitle.publication-title { text-wrap: balance; }
+.thor-authors sup { font-size: .65em; }
+.thor-affiliations {
+  margin: 0 auto 1rem;
+  line-height: 1.9;
+}
+.thor-affiliations span {
+  display: inline-block;
+  margin: 0 .45rem;
+}
+.thor-affiliations sup {
+  margin-right: .12rem;
+}
+.thor-study .study-intro {
+  max-width: 60rem;
+  margin: 0 auto 2rem;
+  font-size: 1.2rem;
+}
+.thor-study h3.title:not(:first-of-type),
+.thor-study .columns + h3.title {
+  margin-top: 3rem;
+}
+.study-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #bbb;
+  border-radius: 10px;
+  background: #000;
+}
+.study-video[width="1280"] { aspect-ratio: 16 / 9; }
+.study-video[width="960"] { aspect-ratio: 3 / 2; }
+#teleoperation video {
+  max-width: 960px;
+  margin: auto;
+}
+.thor-study figcaption {
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+.study-plots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 75rem;
+  margin: auto;
+}
+.study-plots img { width: 100%; }
+.thor-study .study-note, .study-table caption {
+  max-width: 55rem;
+  margin: .8rem auto 0;
+  font-size: 1rem;
+  color: #505050;
+}
+.study-table caption { padding-bottom: .8rem; }
+.thor-study .study-table {
+  margin: 0 auto;
+  max-width: 54rem;
+  font-size: 1.06rem;
+  font-variant-numeric: tabular-nums;
+}
+.thor-study .study-table th,
+.thor-study .study-table td {
+  text-align: right;
+  vertical-align: middle;
+  padding: .65rem .8rem;
+  white-space: nowrap;
+}
+.thor-study .study-table th:first-child {
+  text-align: left;
+  white-space: normal;
+}
+.study-table tbody th { font-weight: 400; }
+.thor-result, .study-table .thor-result th, .success-rates td:last-child {
+  font-weight: 700;
+  color: #242424;
+  background: #f5f5f5;
+}
+@media screen and (max-width: 768px) {
+  .thor-authors { font-size: 1.08rem; }
+  .thor-affiliations span { display: block; margin: 0; }
+  .thor-study .study-intro { font-size: 1.05rem; }
+  .study-plots { grid-template-columns: 1fr; max-width: 420px; gap: 1.2rem; }
+  .thor-study .study-table { font-size: clamp(.75rem, 3.4vw, 1rem); }
+  .thor-study .study-table th,
+  .thor-study .study-table td { padding: .55rem .26rem; }
+  .thor-study .success-rates { font-size: clamp(.69rem, 3.2vw, 1rem); }
+}
+@media screen and (min-width: 769px) and (max-height: 520px) {
+  .hero .title.publication-title { font-size: 3rem !important; }
+  .hero .subtitle.publication-title { font-size: 1.5rem !important; }
+  .thor-authors { font-size: 1.05rem; }
+}

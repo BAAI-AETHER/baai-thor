@@ -1,12 +1,23 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="description"
-        content="Deformable Neural Radiance Fields creates free-viewpoint portraits (nerfies) from casually captured videos.">
-  <meta name="keywords" content="Nerfies, D-NeRF, NeRF">
+  <meta name="description" content="Thor coordinates a humanoid robot’s legs, waist and arms under heavy loads. See the Unitree G1 tow a 1.7-ton car, open a fire door and perform teleoperated tasks.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thor: Towards Human-Level Whole-Body Reactions under Intense Contact-Rich Environments</title>
+  <title>Thor: Towards Human-Inspired Whole-Body Reactions for Intense Contact-Rich Environments</title>
+  <meta property="og:title" content="Thor: Towards Human-Inspired Whole-Body Reactions for Intense Contact-Rich Environments">
+  <meta name="citation_title" content="Thor: Towards Human-Inspired Whole-Body Reactions for Intense Contact-Rich Environments">
+  <meta name="citation_author" content="Gangyang Li">
+  <meta name="citation_author" content="Hongzhe Shi">
+  <meta name="citation_author" content="Qing Shi">
+  <meta name="citation_author" content="Youhao Hu">
+  <meta name="citation_author" content="Cong Ma">
+  <meta name="citation_author" content="Zhongyuan Wang">
+  <meta name="citation_author" content="Xinlong Wang">
+  <meta name="citation_author" content="Shaqi Luo">
+  <meta name="citation_arxiv_id" content="2510.26280v4">
+  <meta name="citation_date" content="2026/09/21">
+  <meta name="citation_pdf_url" content="https://baai-aether.github.io/baai-thor/Thor.pdf">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
@@ -32,13 +43,10 @@
   <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="./static/css/index.css">
-  <link rel="icon" href="./static/images/favicon.svg">
+  <link rel="stylesheet" href="./thor-study.css">
 
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="./static/js/fontawesome.all.min.js"></script>
-  <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
-  <script src="./static/js/index.js"></script>
+  <script defer src="./thor-study.js"></script>
 </head>
 <body>
 
@@ -65,15 +73,17 @@
       BAAI Thor
     </h1>
     <h1 class="subtitle is-1 publication-title is-size-4-mobile" style="font-size: 3.5rem; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);">
-      <u style="text-decoration-color: red;">T</u>owards <u style="text-decoration-color: red;">H</u>uman-level Wh<u style="text-decoration-color: red;">O</u>le-body <u style="text-decoration-color: red;">R</u>eactions under Intense Contact-Rich Environments
+      <u style="text-decoration-color: red;">T</u>owards <u style="text-decoration-color: red;">H</u>uman-Inspired <span class="is-inline-block">Wh<u style="text-decoration-color: red;">o</u>le-Body</span> <u style="text-decoration-color: red;">R</u>eactions for Intense <span class="is-inline-block">Contact-Rich</span> Environments
     </h1>
-    <p style="font-size: 1.5rem; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);">
-      <a href="">Gangyang Li</a>, 
-      <a href="">Qing Shi</a>, 
-      <a href="">Youhao Hu</a>, 
-      <a href="">Zhongyuan Wang</a>, 
-      <a href="">Xinlong Wang</a>, 
-      <a href="">Shaqi Luo<sup>*</sup></a>
+    <p class="thor-authors" style="text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);">
+      <span class="author-block">Gangyang Li<sup>1,2</sup>,</span>
+      <span class="author-block">Hongzhe Shi<sup>1,3</sup>,</span>
+      <span class="author-block">Qing Shi<sup>2</sup>,</span>
+      <span class="author-block">Youhao Hu<sup>1</sup>,</span>
+      <span class="author-block">Cong Ma<sup>4</sup>,</span>
+      <span class="author-block">Zhongyuan Wang<sup>1</sup>,</span>
+      <span class="author-block">Xinlong Wang<sup>1</sup>,</span>
+      <span class="author-block">Shaqi Luo<sup>1,*</sup></span>
     </p>
   </div>
 </div>
@@ -87,25 +97,38 @@
       <div class="columns is-centered">
         <div class="column has-text-centered">
         
+          <p class="thor-affiliations">
+            <span><sup>1</sup>Beijing Academy of Artificial Intelligence</span>
+            <span><sup>2</sup>Beijing Institute of Technology</span>
+            <span><sup>3</sup>Tsinghua University</span>
+            <span><sup>4</sup>XYZ Embodied AI</span>
+            <span>* Corresponding author</span>
+          </p>
           <div class="publication-links">
 
             <span class="link-block">
-              <a href="https://arxiv.org/abs/2510.26280" class="external-link button is-normal is-rounded is-dark" title="View on arXiv">
+              <a href="https://arxiv.org/abs/2510.26280v4" class="external-link button is-normal is-rounded is-dark" title="View on arXiv">
                 <span class="icon">
                     <i class="ai ai-arxiv"></i>
                 </span>
-                <span>arXiv</span>
+                <span>arXiv v4</span>
               </a>
             </span>
 
             <span class="link-block">
-              <a href="#" class="external-link button is-normal is-rounded is-dark" title="View Source Code on GitHub">
-                <span class="icon">
-                    <i class="fab fa-github"></i>
-                </span>
-                <span>Code(Coming Soon)</span>
-                </a>
+              <a href="./Thor.pdf" class="external-link button is-normal is-rounded is-dark" title="Read the paper (arXiv v4)">
+                <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                <span>Paper (PDF)</span>
+              </a>
             </span>
+
+            <span class="link-block">
+              <span class="button is-normal is-rounded is-dark" aria-disabled="true">
+                <span class="icon"><i class="fab fa-github"></i></span>
+                <span>Code (Coming Soon)</span>
+              </span>
+            </span>
+          </div>
         </div>
       </div>
     </div>
@@ -131,7 +154,7 @@
         <h2 class="title is-2">Abstract</h2>
         <div class="content has-text-justified">
           <p class="abstract-text" style="font-size: 0.95rem; line-height: 1.5;">
-            Humanoids hold great potential for service, industrial, and rescue applications, in which robots must sustain whole-body stability while performing intense, contact-rich interactions with the environment. However, enabling humanoids to generate human-like, adaptive responses under such conditions remains a major challenge. To address this, we propose Thor, a humanoid framework for human-level whole-body reactions in contact-rich environments. Based on the robot’s force analysis, we design a force-adaptive torso-tilt (FAT2) reward function to encourage humanoids to exhibit human-like responses during force-interaction tasks. To mitigate the high-dimensional challenges of humanoid control, Thor introduces a reinforcement learning architecture that decouples the upper body, waist, and lower body. Each component shares global observations of the whole body and jointly updates its parameters. Finally, we deploy Thor on the Unitree G1, and it substantially outperforms baselines in force-interaction tasks. Specifically, the robot achieves a peak pulling force of 167.7 ± 2.4 N (approximately 48% of the G1’s body weight) when moving backward and 145.5 ± 2.0 N when moving forward, representing improvements of 68.9% and 74.7%, respectively, compared with the best-performing baseline. Moreover, Thor is capable of pulling a loaded rack (130 N) and opening a fire door with one hand (60 N). These results highlight Thor’s effectiveness in enhancing humanoid force-interaction capabilities.
+            Maintaining whole-body stability and motion tracking under large interaction forces remains challenging for humanoids. We present Thor, a reinforcement learning framework for forceful humanoid loco-manipulation. Thor jointly trains lower-body, waist, and upper-body policies with shared whole-body observations and body-specific rewards to coordinate locomotion and force adaptation, waist posture regulation, and upper-body motion tracking. We further introduce a force-adaptive torso-tilt (FAT2) objective that derives a load-dependent horizontal center-of-mass offset reference from quasi-static moment balance. Capacity-matched simulation ablations show that the three-policy architecture improves tracking under large external force disturbances, while real-world ablations demonstrate that FAT2 increases peak pulling capability. On the Unitree G1, Thor achieves mean peak dual-hand pulling forces of (167.7 ± 2.4) N and (145.5 ± 2.0) N during backward and forward locomotion, exceeding the best-performing baseline by 68.9% and 74.7%, respectively. Real-world demonstrations include opening a fire door with one hand using approximately 60 N of pulling force and towing a 1.7-ton passenger car.
           </p>
         </div>
       </div>
@@ -151,11 +174,110 @@
 </section>
 
 
+<section class="section thor-study" id="simulation">
+  <div class="container has-text-centered">
+    <h2 class="title is-2">Simulation Comparison</h2>
+    <p class="study-intro">Watch how Thor leans against the pull and returns upright as the load eases. Each video shows Thor above FALCON at 2× speed.</p>
+    <div class="columns is-centered">
+      <figure class="column is-half">
+        <video class="study-video" width="1280" height="720" controls muted loop playsinline preload="none"
+               aria-label="Backward motion under load, Thor above FALCON"
+               poster="./static/videos/sim-backward.jpg" src="./static/videos/sim-backward.mp4"></video>
+        <figcaption>Backward motion · up to 167 N</figcaption>
+      </figure>
+      <figure class="column is-half">
+        <video class="study-video" width="1280" height="720" controls muted loop playsinline preload="none"
+               aria-label="Forward motion under load, Thor above FALCON"
+               poster="./static/videos/sim-forward.jpg" src="./static/videos/sim-forward.mp4"></video>
+        <figcaption>Forward motion · up to 145 N</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section thor-study" id="ablation">
+  <div class="container has-text-centered">
+    <h2 class="title is-2">Ablation Study</h2>
+    <h3 class="title is-4">How does a separate waist policy affect tracking?</h3>
+    <p class="study-intro">We trained one, two or three policies with the same 29 controllable joints, force-adaptive torso-tilt objective (FAT2) and training budget. Model sizes differed by less than 1%. Under large external forces, the three-policy controller kept the waist, arms and walking velocity closer to their targets.</p>
+    <figure>
+      <a class="study-plots" href="./Thor.pdf#page=6" aria-label="See Figure 5 and the simulation protocol on page 6 of the paper">
+        <img loading="lazy" src="./thor-waist.png" width="810" height="632" alt="Waist joint angle error. At large forces the three-policy model has the lowest error.">
+        <img loading="lazy" src="./thor-upper.png" width="810" height="632" alt="Upper-body position error rises more slowly under large forces with three policies.">
+        <img loading="lazy" src="./thor-velocity.png" width="810" height="632" alt="Planar velocity error for Thor, its two variants and FALCON as external force increases.">
+      </a>
+      <figcaption class="study-note"><a href="./Thor.pdf#page=6">Figure 5</a> · Lower errors indicate better tracking. Curves end when a controller falls or loses tracking. FALCON is an external baseline.</figcaption>
+    </figure>
+
+    <h3 class="title is-4">How much can the G1 pull with both hands?</h3>
+    <p class="study-intro">With three policies, adding FAT2 increased mean peak force by <strong>60.3% backward</strong> and <strong>40.4% forward</strong>. With FAT2 enabled, separating waist control from leg control raised those forces by 21.2% and 13.7%, respectively.</p>
+    <table class="table is-fullwidth study-table">
+      <caption>Mean peak pulling force ± standard error (N)</caption>
+      <thead>
+        <tr><th scope="col">Controller</th><th scope="col">Backward</th><th scope="col">Forward</th></tr>
+      </thead>
+      <tbody>
+        <tr class="thor-result"><th scope="row">Thor · Three policies with FAT2</th><td>167.7 ± 2.4</td><td>145.5 ± 2.0</td></tr>
+        <tr><th scope="row">Two policies with FAT2 (waist and legs together)</th><td>138.4 ± 5.4</td><td>128.0 ± 3.5</td></tr>
+        <tr><th scope="row">Three policies without FAT2</th><td>104.6 ± 4.6</td><td>103.6 ± 3.9</td></tr>
+      </tbody>
+    </table>
+    <p class="study-note"><a href="./Thor.pdf#page=7">Table II</a> · Each condition included 20 trials on the robot. We took the peak force over 10 seconds of stable pulling in each trial.</p>
+  </div>
+</section>
+
+<section class="section thor-study" id="real-world">
+  <div class="container has-text-centered">
+    <h2 class="title is-2">Real-World Comparison</h2>
+    <p class="study-intro">Each video compares four controllers on one teleoperated task. A check mark indicates a successful attempt and a cross indicates a failed attempt.</p>
+    <div class="columns is-multiline is-centered">
+      <figure class="column is-half">
+        <video class="study-video" width="960" height="640" controls muted loop playsinline preload="none"
+               aria-label="Water lifting with SONIC, HEFT, FALCON and Thor"
+               poster="./static/videos/compare-water.jpg" src="./static/videos/compare-water.mp4"></video>
+        <figcaption>Water lifting</figcaption>
+      </figure>
+      <figure class="column is-half">
+        <video class="study-video" width="960" height="640" controls muted loop playsinline preload="none"
+               aria-label="Wheelchair pushing with SONIC, HEFT, FALCON and Thor"
+               poster="./static/videos/compare-wheelchair.jpg" src="./static/videos/compare-wheelchair.mp4"></video>
+        <figcaption>Wheelchair pushing</figcaption>
+      </figure>
+      <figure class="column is-half">
+        <video class="study-video" width="960" height="640" controls muted loop playsinline preload="none"
+               aria-label="Rack pulling with SONIC, HEFT, FALCON and Thor"
+               poster="./static/videos/compare-rack.jpg" src="./static/videos/compare-rack.mp4"></video>
+        <figcaption>Pulling a rack</figcaption>
+      </figure>
+      <figure class="column is-half">
+        <video class="study-video" width="960" height="640" controls muted loop playsinline preload="none"
+               aria-label="Opening a refrigerator with SONIC, HEFT, FALCON and Thor"
+               poster="./static/videos/compare-fridge.jpg" src="./static/videos/compare-fridge.mp4"></video>
+        <figcaption>Opening a refrigerator door</figcaption>
+      </figure>
+    </div>
+    <h3 class="title is-4">Task success rates</h3>
+    <table class="table is-fullwidth study-table success-rates">
+      <caption>20 trials per controller on each of the four tasks in <a href="./Thor.pdf#page=7">Table III</a></caption>
+      <thead>
+        <tr><th scope="col">Task</th><th scope="col">SONIC</th><th scope="col">HEFT</th><th scope="col">FALCON</th><th scope="col">Thor</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Lift 10 kg of water</th><td>75%</td><td>95%</td><td>90%</td><td>100%</td></tr>
+        <tr><th scope="row">Push a wheelchair</th><td>20%</td><td>85%</td><td>85%</td><td>95%</td></tr>
+        <tr><th scope="row">Open a fire door</th><td>0%</td><td>15%</td><td>60%</td><td>85%</td></tr>
+        <tr><th scope="row">Tow a 1.7-ton car</th><td>0%</td><td>0%</td><td>0%</td><td>80%</td></tr>
+      </tbody>
+    </table>
+    <p class="study-note">Water lifting and wheelchair pushing appear in both the videos and the benchmark. The rack and refrigerator clips show additional tasks.</p>
+  </div>
+</section>
+
 <section class="section">
   <div class="container">
     <h2 class="title is-2" style="text-align: center;">Car-Pulling Test (Humanoid: 35 kg, Vehicle + Load: ≈ 1,400 kg)</h2>
     <p class="has-text-centered" style="font-size: 1.2rem; margin-bottom: 2rem;">
-      Demonstrates Thor’s whole-body coordination, stability, and balance control while performing a high-force pulling task.
+      The original trials below used a vehicle and load of about 1,400 kg. In the separate <a href="./Thor.pdf#page=7">1.7-ton test</a> shown in the overview video, Thor towed a car in neutral with two adults inside for over 5 m.
     </p>
     <div class="columns is-centered">
       <div class="column is-half has-text-centered">
@@ -191,30 +313,33 @@
 </section>
 
 
-<section class="column is-full-width is-centered has-text-centered">
-  
-  <h2 class="title is-2" style="text-align: center;">
-    Open a Fire Door (≈ 60 N)
-  </h2>
-  <p class="has-text-centered" style="font-size: 1.2rem; margin-bottom: 2rem;">
-    Showcases Thor’s ability to perform single-arm, unbalanced contact interactions with a rigid environment, highlighting its force-interaction and manipulation capabilities in contact-rich tasks.
-  </p>
-  <video 
-    autoplay 
-    loop 
-    muted 
-    playsinline 
-    src="./static/videos/openfiredoor.mov" 
-    poster="./static/videos/loading-icon.gif" 
-    style="border: 1px solid #bbb; border-radius: 10px; width: 70%;">
-  </video>
+<section class="section thor-study" id="fire-door">
+  <div class="container has-text-centered">
+    <h2 class="title is-2">Open a Fire Door (≈ 60 N)</h2>
+    <p class="study-intro">Thor steps backward while pulling the handle with one hand, then walks through the doorway.</p>
+    <div class="columns is-centered">
+      <figure class="column is-half">
+        <video class="study-video" width="1280" height="720" controls muted loop playsinline preload="none"
+               aria-label="Single-hand fire-door opening, Thor on the left and FALCON on the right"
+               poster="./static/videos/compare-fire-door.jpg" src="./static/videos/compare-fire-door.mp4"></video>
+        <figcaption>Thor and FALCON · Selected trials at 2× speed</figcaption>
+      </figure>
+      <figure class="column is-half">
+        <video class="study-video" width="1280" height="720" controls muted loop playsinline preload="none" aria-label="Original fire-door demonstration">
+          <source src="./static/videos/openfiredoor.mov" type="video/mp4">
+          <source src="./static/videos/openfiredoor-web.mp4" type="video/mp4">
+        </video>
+        <figcaption>Original trials · Thor and baseline</figcaption>
+      </figure>
+    </div>
+  </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <h2 class="title is-2" style="text-align: center;">Pull a Rack (≈ 85 kg)</h2>
+    <h2 class="title is-2" style="text-align: center;">Pull a Rack (70 kg Payload)</h2>
     <p class="has-text-centered" style="font-size: 1.2rem; margin-bottom: 2rem;">
-      Highlights Thor’s skill in dragging moderate-mass objects while maintaining coordinated upper- and lower-body dynamics and full-body stability in complex force-interaction scenarios.
+      Moving the rack with a 70 kg load requires about 130 N of pulling force. The two rows compare forward and backward pulling.
     </p>
     <div class="columns is-centered">
       <div class="column is-half has-text-centered">
@@ -242,7 +367,7 @@
         <video autoplay loop muted playsinline src="./static/videos/baseline-backward.mov"
                poster="./static/videos/loading-icon.gif"
                style="border: 1px solid #bbb; border-radius: 10px; width: 100%;"></video>
-        <p style="margin-top: 10px; font-size: 1.1rem;">Baseline forward</p>
+        <p style="margin-top: 10px; font-size: 1.1rem;">Baseline backward</p>
       </div>
     </div>
 
@@ -251,16 +376,16 @@
 
 <section class="section">
   <div class="container">
-    <h2 class="title is-2" style="text-align: center;">Operate a wheelchair (≈ 75kg)</h2>
+    <h2 class="title is-2" style="text-align: center;">Push a Wheelchair (60 kg Payload)</h2>
     <p class="has-text-centered" style="font-size: 1.2rem; margin-bottom: 2rem;">
-      Illustrates Thor’s precise manipulation and steering of a heavy wheelchair under strong physical interactions, demonstrating accurate command following and robust whole-body control.
+      The G1 steers a wheelchair carrying a 60 kg robot through a turn and moves it backward in a separate trial.
     </p>
     <div class="columns is-centered">
       <div class="column is-half has-text-centered">
         <video autoplay loop muted playsinline src="./static/videos/make_a_turn.mp4"
                poster="./static/videos/loading-icon.gif"
                style="border: 1px solid #bbb; border-radius: 10px; width: 100%;"></video>
-        <p style="margin-top: 10px; font-size: 1.1rem;">Thor make a turn</p>
+        <p style="margin-top: 10px; font-size: 1.1rem;">Thor turning</p>
       </div>
       <div class="column is-half has-text-centered">
         <video autoplay loop muted playsinline src="./static/videos/backward.mov"
@@ -300,29 +425,27 @@
 
 
 
-<!-- <section class="section" id="BibTeX">
-  <div class="container is-max-desktop content">
-    <h2 class="title">BibTeX</h2>
-    <pre><code>@article{
-  author    = {Gangyang Li, Qing Shi, Youhao Hu, Zhongyuan Wang, Xinlong Wang, Shaqi Luo},
-  title     = {Thor: Towards Human-Level Whole-Body Reactions under Intense Contact-Rich Environments},
-  journal   = {},
-  year      = {},
-}</code></pre>
+<section class="section thor-study" id="teleoperation">
+  <div class="container has-text-centered">
+    <h2 class="title is-2">Teleoperated Manipulation</h2>
+    <p class="study-intro">An operator guides Thor through a door, disposes of trash, puts an item away and moves a chair. The four demonstrations play at 2× speed.</p>
+    <video class="study-video" width="1280" height="720" controls muted loop playsinline preload="none"
+           aria-label="Teleoperated door entry, waste disposal, storage and chair moving"
+               poster="./static/videos/teleoperation.jpg" src="./static/videos/teleoperation.mp4"></video>
   </div>
-</section> -->
+</section>
 
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
-    <pre><code>@misc{li2025thorhumanlevelwholebodyreactions,
-  title         = {Thor: Towards Human-Level Whole-Body Reactions under Intense Contact-Rich Environments},
-  author        = {Gangyang Li and Qing Shi and Youhao Hu and Zhongyuan Wang and Xinlong Wang and Shaqi Luo},
-  year          = {2025},
-  eprint        = {2510.26280},
+    <pre><code>@misc{li2026thor,
+  title         = {{Thor}: Towards Human-Inspired Whole-Body Reactions for Intense Contact-Rich Environments},
+  author        = {Gangyang Li and Hongzhe Shi and Qing Shi and Youhao Hu and Cong Ma and Zhongyuan Wang and Xinlong Wang and Shaqi Luo},
+  year          = {2026},
+  eprint        = {2510.26280v4},
   archivePrefix = {arXiv},
   primaryClass  = {cs.RO},
-  url           = {https://arxiv.org/abs/2510.26280}
+  url           = {https://arxiv.org/abs/2510.26280v4}
 }</code></pre>
   </div>
 </section>
