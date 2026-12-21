@@ -6,7 +6,7 @@
   <title>Thor: Towards Human-Inspired Whole-Body Reactions for Intense Contact-Rich Environments</title>
   <meta name="description" content="Thor coordinates the arms, waist and legs of a Unitree G1 to pull a 1.7-ton car, open a fire door and handle heavy loads. Explore the paper and experiments from BAAI.">
   <meta property="og:title" content="BAAI Thor · Human-inspired whole-body reactions">
-  <meta property="og:image" content="https://baai-aether.github.io/baai-thor/thor-towing.jpg">
+  <meta property="og:image" content="https://baai-aether.github.io/baai-thor/thor-original.jpg">
   <meta name="citation_title" content="Thor: Towards Human-Inspired Whole-Body Reactions for Intense Contact-Rich Environments">
   <meta name="citation_author" content="Gangyang Li">
   <meta name="citation_author" content="Hongzhe Shi">
@@ -29,8 +29,11 @@
 </header>
 <main>
   <figure class="hero">
-    <video id="teaser" autoplay muted loop playsinline controls poster="thor-towing.jpg" width="1600" height="630" aria-label="A Unitree G1 walking backward as it tows a car" src="thor-towing.mp4"></video>
-    <figcaption><span>Unitree G1 towing a 1.7-ton car</span><span>2× speed</span></figcaption>
+    <video id="teaser" autoplay muted loop playsinline controls poster="thor-original.jpg" width="1280" height="720" aria-label="A Unitree G1 walking backward as it tows a car">
+      <source src="static/videos/pull_car.mov" type="video/mp4">
+      <source src="thor-original.mp4" type="video/mp4">
+    </video>
+    <figcaption><span>Unitree G1 towing a car</span></figcaption>
     <button id="toggle" type="button" aria-label="Pause towing video" hidden>Ⅱ</button>
   </figure>
   <section class="intro">
