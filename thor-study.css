@@ -94,3 +94,4 @@
   .hero .subtitle.publication-title { font-size: 1.5rem !important; }
   .thor-authors { font-size: 1.05rem; }
 }
+video[data-trial] { aspect-ratio: 16 / 9; }
